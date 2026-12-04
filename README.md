@@ -103,7 +103,7 @@ are not redistributed here; see each provider's licence. Code: MIT licence. Deri
 
 ## Citation
 
-Archived release: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+Archived release: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24837278.svg)](https://doi.org/10.5281/zenodo.24837278)
 
 Please cite the paper and the archived release (GitHub's "Cite this repository" button uses `CITATION.cff`).
 
