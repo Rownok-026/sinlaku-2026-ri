@@ -1,0 +1,17 @@
+,Pre-RI,Steady RI,Explosive RI,Post-peak
+"Maximum wind (kt), start–end",25–37,39–84,84–154,154–112
+Mean translation speed (kt),4.3,3.2,6.9,6.6
+RMW (nm),25–70,23–30,12–15,12–23
+"Shear, 200–800 km (m s-1)",5.8,5.1,2.2,2.9
+"Shear, ±3° box (m s-1)",14.5,17.0,15.2,18.1
+"500-hPa RH, 200–800 km (%)",69,69,64,48
+"500-hPa RH, ≤200 km (%)",94,93,95,96
+"850-hPa vorticity, ≤200 km (1e-5 s-1)",16,25,28,37
+"200-hPa divergence, ≤500 km (1e-5 s-1)",2.7,2.8,2.3,2.5
+"OHC ≤100 km, pre-storm / in-storm (kJ cm-2)",123 / 110,119 / 82,119 / 74,114 / 90
+OHC change (%),-11,-31,-38,-21
+OSTIA SST change (°C),-0.3,-0.8,-1.3,-0.7
+"ERA5 LH + SH, ≤100 km (W m-2)",246,341,288,298
+"IMERG rain, ≤50 km (mm h-1)",2.6,12.0,16.4,17.4
+Rain asymmetry A1,1.09,0.77,0.53,0.26
+"89-GHz ring radius (km), passes","190, 196","88, 62, 46, 32, 38","38, 38, 26, 26, 26","26, 22, 26"

@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this code or the derived data, please cite the paper and this archived release."
+title: "Code and derived data for: Two-stage rapid intensification of Super Typhoon Sinlaku (2026) over a self-cooled ocean"
+type: software
+authors:
+  - family-names: "Sarder"
+    given-names: "Shamin Rownok"
+    affiliation: "Department of Oceanography and Hydrography, Bangladesh Maritime University, Dhaka, Bangladesh"
+    orcid: "https://orcid.org/0009-0004-9402-5723"
+  - family-names: "Moontahab"
+    given-names: "Ashraful"
+    affiliation: "Bangladesh Institute of Maritime Research and Development (BIMRAD), Dhaka, Bangladesh"
+    orcid: "https://orcid.org/0009-0006-5318-8723"
+    email: "ashrafulmoontahab163@gmail.com"
+  - family-names: "Nahar"
+    given-names: "Nasrin Umme"
+    affiliation: "Department of Oceanography and Hydrography, Bangladesh Maritime University, Dhaka, Bangladesh"
+  - family-names: "Khan"
+    given-names: "Tasin Sumaia"
+    affiliation: "Department of Oceanography and Hydrography, Bangladesh Maritime University, Dhaka, Bangladesh"
+  - family-names: "Akter"
+    given-names: "Tuly"
+    affiliation: "Bangladesh Institute of Maritime Research and Development (BIMRAD), Dhaka, Bangladesh"
+contact:
+  - family-names: "Moontahab"
+    given-names: "Ashraful"
+    email: "ashrafulmoontahab163@gmail.com"
+license: MIT
+repository-code: "https://github.com/Rownok-026/sinlaku-2026-ri"
+version: "1.0.0"
+date-released: "2026-12-04"
+keywords:
+  - rapid intensification
+  - tropical cyclone
+  - western North Pacific
+  - ocean heat content
+  - vertical wind shear
+  - passive microwave
